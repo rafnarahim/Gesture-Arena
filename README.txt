@@ -1,0 +1,3 @@
+GESTURE ARENA
+Copy game.py, gesture_detector.py and opponent.py into your existing computer vision folder. Keep hand_landmarker.task and .venv there. Back up old Python files first. Run python game.py from the activated environment. No extra sound or image libraries required. If model missing, download the MediaPipe hand landmarker task from the official URL in the chat.
+SPACE/ENTER starts a round; D cycles difficulty; M toggles multiplayer and resets scores; R resets; F toggles fullscreen; V mutes/unmutes; ESC quits. Multiplayer: one hand per player, left and right halves of mirrored webcam. Hold gesture steady near countdown end. AI learns only from completed rounds in the current session. Reset clears history. Expert is heuristic, not guaranteed to beat you.
